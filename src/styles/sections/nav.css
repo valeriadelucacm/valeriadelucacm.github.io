@@ -1,0 +1,16 @@
+/* ---------- NAV ---------- */
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: .8rem var(--pad);
+  background: rgba(234,230,221,.82); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(0,0,0,.06);
+}
+.nav__logo { display: flex; align-items: center; gap: .7rem; text-decoration: none; font-family: var(--serif); font-size: 1.3rem; }
+.mono { width: 34px; height: 48px; color: var(--negro); flex-shrink: 0; }
+.nav__links { display: flex; align-items: center; gap: 2rem; }
+.nav__links a:not(.btn) { text-decoration: none; font-size: .88rem; position: relative; }
+.nav__links a:not(.btn)::after { content: ""; position: absolute; left: 0; bottom: -3px; width: 0; height: 1px; background: var(--terracota); transition: width .3s; }
+.nav__links a:not(.btn):hover::after { width: 100%; }
+.nav__toggle { display: none; background: none; border: 0; padding: .5rem; cursor: pointer; }
+.nav__toggle span { display: block; width: 24px; height: 1.5px; background: var(--negro); margin: 6px 0; transition: transform .3s; }

@@ -1,0 +1,21 @@
+/* =========================================================
+   Valeria Deluca · Identidad visual
+   Terracota #C17B65 · Malva #A05C7B · Rosa #DDB3A1
+   Crema #EAE6DD · Negro #000000
+   Tipografías: angle (títulos → Playfair Display como alternativa web) + Poppins
+   ========================================================= */
+:root {
+  --terracota: #C17B65;
+  --malva: #A05C7B;
+  --rosa: #DDB3A1;
+  --crema: #EAE6DD;
+  --negro: #000000;
+  --tinta: #1d1715;
+  --papel: #F3F0EA;
+  --serif: "angle", "Playfair Display", "Times New Roman", serif;
+  --sans: "Poppins", system-ui, sans-serif;
+  --hand: "Caveat", "Segoe Print", cursive;
+  --radius: 18px;
+  --max: 1200px;
+  --pad: clamp(1.25rem, 4vw, 3rem);
+}

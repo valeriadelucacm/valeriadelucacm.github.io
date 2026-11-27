@@ -1,0 +1,49 @@
+/* ---------- CASOS ---------- */
+.cases { padding: clamp(5rem, 10vw, 8rem) var(--pad); max-width: calc(var(--max) + 2 * var(--pad)); margin: 0 auto; }
+.case {
+  display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: center;
+  padding: clamp(2rem, 4vw, 3.5rem) 0; border-top: 1px solid rgba(0,0,0,.14);
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+.case--reverse .case__info { order: 2; }
+.case__index { font-size: .78rem; letter-spacing: .25em; font-weight: 600; color: var(--malva); margin: 0 0 .6rem; }
+.case__info p { margin: 0 0 1rem; }
+.label { display: block; font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 600; color: var(--terracota); margin-bottom: .35rem; }
+p.label { margin: 1.4rem 0 .6rem; }
+.list { margin: 0 0 1.5rem; padding: 0; list-style: none; }
+.list li { position: relative; padding-left: 1.5rem; margin-bottom: .45rem; font-size: .95rem; }
+.list li::before { content: "✦"; position: absolute; left: 0; color: var(--terracota); font-size: .8rem; top: .15rem; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin: 1.5rem 0; }
+.stats div { background: var(--papel); border-radius: 14px; padding: .9rem .6rem; text-align: center; }
+.stats strong { display: block; font-family: var(--serif); font-weight: 400; font-size: clamp(1.3rem, 2.2vw, 1.75rem); color: var(--terracota); line-height: 1.1; }
+.stats span { font-size: .7rem; letter-spacing: .05em; }
+.learning { background: var(--rosa); padding: 1.1rem 1.3rem; border-radius: 14px; font-size: .92rem; }
+.learning .hand { color: var(--malva); font-size: 1.35rem; margin-right: .3rem; }
+.chips { list-style: none; padding: 0; margin: 0 0 .5rem; display: flex; flex-wrap: wrap; gap: .45rem; }
+.chips li { border: 1px solid var(--terracota); color: var(--terracota); border-radius: 999px; padding: .3rem .9rem; font-size: .8rem; font-weight: 400; }
+.pillars { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+.pillars div { background: var(--papel); border-radius: 14px; padding: 1rem 1.1rem; border-left: 3px solid var(--terracota); }
+.pillars dt { font-weight: 600; font-size: .75rem; letter-spacing: .15em; text-transform: uppercase; margin-bottom: .25rem; }
+.pillars dd { margin: 0; font-size: .87rem; line-height: 1.5; }
+.tags { font-weight: 500; font-size: .88rem; margin-top: 1.4rem !important; }
+
+.case__gallery { position: relative; }
+.shot { border-radius: 12px; box-shadow: 0 20px 40px -22px rgba(0,0,0,.55); background: #fff; }
+.case__gallery--emicons { display: grid; grid-template-columns: 1.3fr 1fr 1fr; grid-template-rows: auto auto; gap: .9rem; align-items: start; }
+.case__gallery--emicons .shot--main { grid-row: span 2; transform: rotate(-2deg); }
+.case__gallery--emicons .shot:nth-child(2) { transform: rotate(2deg); }
+.case__gallery--emicons .shot:nth-child(3) { margin-top: 2.5rem; transform: rotate(-1deg); }
+.gallery__caption { grid-column: 2 / span 2; text-align: center; margin-top: .6rem; transform: rotate(-2deg); }
+.case__gallery--phone { display: flex; justify-content: center; }
+/* Las capturas están recortadas al contorno del celular: el radio sigue su curva y tapa las esquinas */
+.case__gallery--phone img { border-radius: 14.5% / 7.1%; }
+.case__gallery--phone img { width: min(320px, 80%); filter: drop-shadow(0 30px 40px rgba(0,0,0,.3)); }
+.case__gallery--phone::before { content: ""; position: absolute; width: 72%; aspect-ratio: 1; border-radius: 50%; background: var(--rosa); top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: -1; }
+.note--case { right: 0; bottom: 8%; transform: rotate(-8deg); font-size: 1.5rem; z-index: 2; background: var(--crema); padding: .3rem .8rem; border-radius: 10px; }
+.case__gallery--amaro { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem; }
+.case__gallery--amaro .shot:nth-child(1) { transform: rotate(-3deg); }
+.case__gallery--amaro .shot:nth-child(2) { transform: translateY(-1.5rem); }
+.case__gallery--amaro .shot:nth-child(3) { transform: rotate(3deg); }
+.shot { transition: transform .4s ease; }
+.case__gallery .shot:hover { transform: scale(1.04) rotate(0) !important; z-index: 2; position: relative; }
+

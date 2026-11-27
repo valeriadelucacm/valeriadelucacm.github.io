@@ -1,0 +1,24 @@
+/* ---------- SOBRE MÍ ---------- */
+.about {
+  max-width: var(--max); margin: 0 auto; padding: clamp(5rem, 10vw, 8rem) var(--pad);
+  display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(2.5rem, 6vw, 6rem); align-items: center;
+}
+.about__media { position: relative; justify-self: center; }
+.polaroid {
+  position: relative; margin: 0; background: #fffdf9; padding: 14px 14px 56px;
+  transform: rotate(-3deg); box-shadow: 0 24px 50px -26px rgba(0,0,0,.5); max-width: 360px;
+}
+.polaroid img { aspect-ratio: 4/5; object-fit: cover; object-position: 50% 25%; width: 100%; }
+.polaroid figcaption { position: absolute; bottom: 12px; left: 0; right: 0; text-align: center; color: var(--tinta); font-size: 1.6rem; }
+.clip {
+  position: absolute; top: -26px; left: 50%; transform: translateX(-50%);
+  width: 46px; height: 56px; border: 3px solid #9a9a9a; border-radius: 12px 12px 6px 6px; border-bottom: 0;
+}
+.clip::after { content: ""; position: absolute; left: 6px; right: 6px; bottom: -10px; height: 20px; background: #3a3a3a; border-radius: 3px; }
+.note--about { right: -60px; bottom: -40px; transform: rotate(-6deg); font-size: 1.5rem; }
+.about__text p { margin: 0 0 1rem; max-width: 36rem; }
+.about__text .h2 em { color: var(--terracota); font-size: 1.15em; }
+.profile { margin: 2rem 0 0; border-top: 1px solid rgba(0,0,0,.15); }
+.profile div { display: grid; grid-template-columns: 130px 1fr; gap: 1rem; padding: .7rem 0; border-bottom: 1px solid rgba(0,0,0,.15); }
+.profile dt { font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 600; color: var(--terracota); padding-top: .2rem; }
+.profile dd { margin: 0; font-size: .92rem; }

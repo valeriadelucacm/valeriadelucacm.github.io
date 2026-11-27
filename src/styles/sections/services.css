@@ -1,0 +1,16 @@
+/* ---------- SERVICIOS ---------- */
+.services { background: var(--negro); color: var(--crema); padding: clamp(5rem, 10vw, 8rem) var(--pad); }
+.services .h2 em { color: var(--rosa); }
+.cards { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+.card {
+  position: relative; padding: 2.2rem 1.6rem 2rem; border-radius: var(--radius);
+  border: 1px solid rgba(234,230,221,.18); transition: background .35s, transform .35s, border-color .35s;
+}
+.card:hover { background: var(--terracota); border-color: var(--terracota); transform: translateY(-6px); }
+.card__num { font-family: var(--serif); font-size: 3rem; line-height: 1; color: var(--rosa); display: block; margin-bottom: 1.4rem; transition: color .35s; }
+.card:hover .card__num { color: var(--crema); }
+.card h3 { font-family: var(--serif); font-weight: 400; font-size: 1.45rem; line-height: 1.2; margin: 0 0 .8rem; }
+.card p { margin: 0; font-size: .9rem; opacity: .85; }
+.card:nth-child(2) { transition-delay: .08s; }
+.card:nth-child(3) { transition-delay: .16s; }
+.card:nth-child(4) { transition-delay: .24s; }

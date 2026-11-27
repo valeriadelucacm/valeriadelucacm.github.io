@@ -1,0 +1,5 @@
+/* ---------- MARQUEE ---------- */
+.marquee { background: var(--malva); color: var(--crema); overflow: hidden; padding: 1.1rem 0; transform: rotate(-1.2deg); margin: 0 -2vw; }
+.marquee__track { display: flex; width: max-content; gap: 1.6rem; animation: marquee 32s linear infinite; font-family: var(--serif); font-size: clamp(1.4rem, 2.6vw, 2rem); white-space: nowrap; }
+.marquee i { font-style: normal; color: var(--rosa); }
+@keyframes marquee { to { transform: translateX(-50%); } }

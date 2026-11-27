@@ -1,0 +1,15 @@
+/* ---------- TESTIMONIOS ---------- */
+.testimonials { background: var(--rosa); padding: clamp(5rem, 10vw, 8rem) var(--pad); }
+.testimonials .h2 em { color: var(--malva); }
+.bubbles { max-width: var(--max); margin: 0 auto; columns: 2 340px; column-gap: 1.5rem; }
+.bubble {
+  break-inside: avoid; margin: 0 0 1.5rem; padding: 1.6rem 1.7rem 1.3rem;
+  background: #fffdf9; border-radius: 22px 22px 22px 6px; position: relative;
+  box-shadow: 0 16px 34px -22px rgba(80,40,30,.55); font-size: .98rem;
+}
+.bubble p { margin: 0 0 .7rem; }
+.bubble footer { font-family: var(--hand); font-size: 1.3rem; color: var(--malva); text-align: right; }
+.bubble--big { font-size: 1.04rem; }
+.bubble--dark { background: var(--negro); color: var(--crema); border-radius: 22px 22px 6px 22px; }
+.bubble--dark footer { color: var(--rosa); }
+.bubble::before { content: "“"; position: absolute; top: -.2rem; right: 1.2rem; font-family: var(--serif); font-size: 4.5rem; line-height: 1; color: var(--terracota); opacity: .5; }

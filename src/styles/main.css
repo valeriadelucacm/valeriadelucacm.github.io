@@ -1,0 +1,26 @@
+/* Punto de entrada de estilos. El orden importa: base → componentes → secciones → responsive. */
+
+/* Base */
+@import "./base/tokens.css";
+@import "./base/reset.css";
+@import "./base/typography.css";
+@import "./base/motion.css";
+
+/* Componentes reutilizables */
+@import "./components/button.css";
+@import "./components/decorations.css";
+@import "./components/social.css";
+
+/* Secciones de la página (en orden de aparición) */
+@import "./sections/nav.css";
+@import "./sections/hero.css";
+@import "./sections/marquee.css";
+@import "./sections/about.css";
+@import "./sections/services.css";
+@import "./sections/cases.css";
+@import "./sections/testimonials.css";
+@import "./sections/contact.css";
+@import "./sections/footer.css";
+
+/* Ajustes por tamaño de pantalla (va al final para sobrescribir) */
+@import "./base/responsive.css";

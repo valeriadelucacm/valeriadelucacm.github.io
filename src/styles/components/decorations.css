@@ -1,0 +1,19 @@
+.tape {
+  position: absolute; width: 120px; height: 34px;
+  background: rgba(221,179,161,.75); box-shadow: 0 2px 6px rgba(0,0,0,.08);
+  -webkit-mask: linear-gradient(90deg, transparent 0 3px, #000 3px calc(100% - 3px), transparent 0);
+}
+.tape--hero { top: 46%; left: -40px; transform: rotate(-18deg); background: rgba(160,92,123,.55); }
+.sticker {
+  position: absolute; background: var(--papel); border-radius: 14px; padding: .9rem 1.1rem;
+  box-shadow: 0 16px 30px -18px rgba(0,0,0,.45);
+}
+.sticker--stat { right: -26px; bottom: 9%; max-width: 170px; transform: rotate(4deg); line-height: 1.25; }
+.sticker--stat strong { display: block; font-family: var(--serif); font-size: 2rem; font-weight: 400; color: var(--terracota); }
+.sticker--stat span { font-size: .72rem; }
+.note { position: absolute; }
+.note--hero { top: -58px; right: -34px; transform: rotate(8deg); text-align: center; font-size: 1.45rem; }
+.star { position: absolute; color: var(--terracota); font-size: 1.8rem; animation: twinkle 3s ease-in-out infinite; }
+.star--1 { left: -34px; top: 12%; }
+.star--2 { right: 18px; bottom: -36px; font-size: 1.3rem; color: var(--malva); animation-delay: 1.2s; }
+@keyframes twinkle { 50% { transform: scale(.6) rotate(45deg); opacity: .6; } }

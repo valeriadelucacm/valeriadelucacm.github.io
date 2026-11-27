@@ -1,0 +1,6 @@
+/* ---------- FOOTER ---------- */
+.footer { background: var(--negro); color: var(--crema); padding: 4rem var(--pad) 2rem; overflow: hidden; }
+.footer__big { font-family: var(--serif); font-size: clamp(3rem, 11vw, 9rem); line-height: 1; margin: 0 0 2.5rem; letter-spacing: -.03em; }
+.footer__big em { color: var(--terracota); }
+.footer__row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; font-size: .8rem; opacity: .75; border-top: 1px solid rgba(234,230,221,.2); padding-top: 1.5rem; }
+.footer__row a { text-decoration: none; }

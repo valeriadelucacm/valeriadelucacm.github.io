@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valeria Deluca · Estratega de Contenido & Social Media</title>
+  <meta name="description" content="Estrategia de social media, creación de contenido, Reels y análisis de métricas para marcas que quieren conectar con la audiencia correcta. Valeria Deluca, Argentina.">
+  <meta property="og:title" content="Valeria Deluca · Estratega de Contenido & Social Media">
+  <meta property="og:description" content="Tu marca tiene una historia para contar. Hagamos que llegue a las personas correctas.">
+  <meta property="og:image" content="/assets/valeria-retrato.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <!-- ============ MONOGRAMA (reutilizable) ============ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="monograma" viewBox="0 0 120 170">
+        <path id="arco" d="M60 8 a52 52 0 0 1 52 52 v50 a52 52 0 0 1 -104 0 v-50 a52 52 0 0 1 52 -52 z" fill="none"/>
+        <rect x="20" y="20" width="80" height="130" rx="40" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <text font-family="Poppins, sans-serif" font-size="9" letter-spacing="2.4" fill="currentColor">
+          <textPath href="#arco">STUDIO × STUDIO × STUDIO × STUDIO × STUDIO × STUDIO ×</textPath>
+        </text>
+        <text x="47" y="104" text-anchor="middle" font-family="Playfair Display, serif" font-size="50" fill="currentColor">V</text>
+        <text x="70" y="104" text-anchor="middle" font-family="Playfair Display, serif" font-size="50" fill="currentColor">D</text>
+      </symbol>
+      <symbol id="icono-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.5"/></g><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></symbol>
+      <symbol id="icono-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></symbol>
+      <symbol id="icono-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452z"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top" data-menu>
+    <a href="#top" class="nav__logo" aria-label="Valeria Deluca, inicio">
+      <svg class="mono"><use href="#monograma"/></svg>
+      <span>Valeria Deluca</span>
+    </a>
+    <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle><span></span><span></span></button>
+    <nav class="nav__links" id="menu-principal" data-menu-panel>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#casos">Casos</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#contacto" class="btn btn--small">¿Trabajamos juntos?</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="hand hero__hello">hola, qué bueno que llegaste ✶</p>
+        <h1 class="hero__title">
+          <svg class="hero__badge" viewBox="0 0 200 200" aria-hidden="true">
+            <path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" fill="none"/>
+            <text font-family="Poppins, sans-serif" font-size="15" letter-spacing="5" fill="currentColor">
+              <textPath href="#circ" textLength="480" lengthAdjust="spacing">COMMUNITY MANAGER × SOCIAL MEDIA × CONTENIDO ×</textPath>
+            </text>
+          </svg>
+          <span>Valeria</span>
+          <span class="indent">Deluca</span>
+        </h1>
+        <p class="hero__role">Estratega de Contenido &amp; Social Media</p>
+        <p class="hero__lead">Tu marca tiene una historia para contar. <em>Hagamos que llegue a las personas correctas.</em></p>
+        <div class="hero__cta">
+          <a href="#contacto" class="btn">Quiero trabajar con vos</a>
+          <a href="#casos" class="btn btn--ghost">Ver casos</a>
+        </div>
+        <p class="hero__tags">Estrategia • Contenido • Redes Sociales • Video en formato corto</p>
+      </div>
+
+      <div class="hero__media">
+        <div class="arch">
+          <img src="/assets/valeria-retrato.jpg" alt="Retrato de Valeria Deluca" width="1254" height="1254">
+        </div>
+        <span class="tape tape--hero"></span>
+        <div class="sticker sticker--stat">
+          <strong>621 mil</strong>
+          <span>visualizaciones en una sola publicación orgánica</span>
+        </div>
+        <p class="hand note note--hero">tu próxima<br>social media manager 👀</p>
+        <span class="star star--1">✦</span>
+        <span class="star star--2">✦</span>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Estrategia</span><i>×</i><span>Planificación</span><i>×</i><span>Copywriting</span><i>×</i><span>Reels</span><i>×</i><span>Métricas</span><i>×</i><span>Comunidad</span><i>×</i>
+        <span>Estrategia</span><i>×</i><span>Planificación</span><i>×</i><span>Copywriting</span><i>×</i><span>Reels</span><i>×</i><span>Métricas</span><i>×</i><span>Comunidad</span><i>×</i>
+      </div>
+    </div>
+
+    <!-- ============ SOBRE MÍ ============ -->
+    <section class="about" id="sobre-mi">
+      <div class="about__media reveal" data-reveal>
+        <figure class="polaroid">
+          <span class="clip"></span>
+          <img src="/assets/valeria-contenido.jpg" alt="Valeria con su tablet y micrófono, lista para crear contenido" loading="lazy" width="1200" height="1600">
+          <figcaption class="hand">creative mode: on</figcaption>
+        </figure>
+        <p class="hand note note--about">del brief al Reel,<br>todo en un lugar ↓</p>
+      </div>
+
+      <div class="about__text reveal" data-reveal>
+        <p class="eyebrow">Sobre mí</p>
+        <h2 class="h2">Soy <em>Valeria</em></h2>
+        <p>Estratega de Contenido y Social Media con experiencia trabajando de forma freelance y en agencias con marcas de diferentes rubros.</p>
+        <p>Desarrollo estrategias, planifico y creo contenido para redes sociales, redacto copies, edito videos de formato corto y analizo resultados para ayudar a las marcas a construir una presencia digital más sólida.</p>
+        <p>Mi enfoque combina <strong>estrategia, creatividad y análisis</strong> para crear contenido que conecte con la audiencia correcta y acompañe los objetivos del negocio.</p>
+
+        <dl class="profile">
+          <div><dt>Base</dt><dd>Argentina</dd></div>
+          <div><dt>Idiomas</dt><dd>Español nativo · Inglés avanzado</dd></div>
+          <div><dt>Experiencia</dt><dd>Freelance desde 2021 · Agencias</dd></div>
+          <div><dt>Formación</dt><dd>HubSpot Academy · Marketing Analytics with Meta (Coursera)</dd></div>
+          <div><dt>Plataformas</dt><dd>Instagram · TikTok · Meta</dd></div>
+          <div><dt>Herramientas</dt><dd>Canva · CapCut · Meta Business Suite · Meta Ads Manager · Trello · ChatGPT</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ SERVICIOS ============ -->
+    <section class="services" id="servicios">
+      <div class="section-head reveal" data-reveal>
+        <p class="eyebrow">Qué hago</p>
+        <h2 class="h2">Servicios pensados para que tu marca <em>se vea, se entienda y se elija</em></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal" data-reveal>
+          <span class="card__num">01</span>
+          <h3>Estrategia de Social Media</h3>
+          <p>Desarrollo estrategias alineadas con la audiencia, el posicionamiento y los objetivos de cada marca.</p>
+        </article>
+        <article class="card reveal" data-reveal>
+          <span class="card__num">02</span>
+          <h3>Estrategia de Contenido</h3>
+          <p>Definición de pilares, temáticas, formatos y dirección de comunicación.</p>
+        </article>
+        <article class="card reveal" data-reveal>
+          <span class="card__num">03</span>
+          <h3>Creación de Contenido</h3>
+          <p>Posts, carruseles, historias, Reels y contenido de formato corto.</p>
+        </article>
+        <article class="card reveal" data-reveal>
+          <span class="card__num">04</span>
+          <h3>Análisis &amp; Optimización</h3>
+          <p>Análisis de métricas para entender qué funciona y mejorar futuras decisiones.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CASOS ============ -->
+    <section class="cases" id="casos">
+      <div class="section-head reveal" data-reveal>
+        <p class="eyebrow">Proyectos seleccionados</p>
+        <h2 class="h2">Casos de <em>éxito</em></h2>
+      </div>
+
+      <!-- EMICONS -->
+      <article class="case reveal" data-reveal>
+        <div class="case__info">
+          <p class="case__index">01 — EMICONS®</p>
+          <h3 class="h3">Estrategia de Contenido &amp; Crecimiento Orgánico</h3>
+          <p><span class="label">El desafío</span>Fortalecer la comunidad de Emicons®, aumentar su alcance orgánico y crear contenido capaz de generar identificación e interacción con su audiencia.</p>
+          <p class="label">La estrategia</p>
+          <ul class="list">
+            <li>Análisis de los intereses y preferencias de contenido de la audiencia</li>
+            <li>Desarrollo de mensajes estratégicos y conceptos de contenido</li>
+            <li>Contenido diseñado para generar identificación, guardados y compartidos</li>
+            <li>Uso de insights de rendimiento para optimizar el contenido futuro</li>
+          </ul>
+          <p class="label">Resultados de una publicación</p>
+          <div class="stats">
+            <div><strong>621 mil</strong><span>visualizaciones</span></div>
+            <div><strong>41,8 mil</strong><span>me gusta</span></div>
+            <div><strong>7.690</strong><span>reposts</span></div>
+            <div><strong>4.893</strong><span>compartidos</span></div>
+          </div>
+          <p class="learning"><span class="hand">aprendizaje →</span> El contenido que parte de una necesidad real de la audiencia y genera identificación puede ampliar significativamente el alcance orgánico y fortalecer el crecimiento de la comunidad.</p>
+        </div>
+        <div class="case__gallery case__gallery--emicons">
+          <img class="shot shot--main" src="/assets/emicons-reel.jpg" alt="Publicación de Emicons con 621 mil visualizaciones" loading="lazy" width="334" height="556">
+          <img class="shot" src="/assets/emicons-post-1.jpg" alt="Publicación de Emicons sobre formación en constelaciones familiares" loading="lazy" width="342" height="471">
+          <img class="shot" src="/assets/emicons-post-2.jpg" alt="Publicación de Emicons: encuentro online de sanación" loading="lazy" width="331" height="458">
+          <p class="hand gallery__caption">↑ otras piezas para la marca</p>
+        </div>
+      </article>
+
+      <!-- ALMA -->
+      <article class="case case--reverse reveal" data-reveal>
+        <div class="case__info">
+          <p class="case__index">02 — ALMA</p>
+          <h3 class="h3">Construcción de Presencia Digital desde Cero</h3>
+          <p><span class="label">El desafío</span>ALMA comenzó sin presencia previa en redes sociales. El objetivo fue construir su comunicación digital desde cero y conectar con familias que buscan acompañamiento y apoyo para adultos mayores.</p>
+          <p class="label">Objetivos</p>
+          <ul class="chips">
+            <li>Crear presencia de marca</li><li>Generar confianza</li><li>Comunicar servicios con claridad</li><li>Conectar con la audiencia adecuada</li><li>Identidad visual consistente</li>
+          </ul>
+          <p class="label">Estrategia de contenido</p>
+          <dl class="pillars">
+            <div><dt>Educar</dt><dd>Información útil para adultos mayores y sus familias.</dd></div>
+            <div><dt>Conectar</dt><dd>Contenido sobre cuidado, autonomía y envejecimiento.</dd></div>
+            <div><dt>Informar</dt><dd>Comunicación clara sobre los servicios de ALMA.</dd></div>
+            <div><dt>Generar confianza</dt><dd>Contenido orientado a construir credibilidad y cercanía.</dd></div>
+          </dl>
+        </div>
+        <div class="case__gallery case__gallery--phone">
+          <img src="/assets/alma-feed.jpg" alt="Feed de Instagram de ALMA construido desde cero" loading="lazy" width="417" height="855">
+          <p class="hand note note--case">de 0 a una marca<br>que transmite confianza ♡</p>
+        </div>
+      </article>
+
+      <!-- AMARO -->
+      <article class="case reveal" data-reveal>
+        <div class="case__info">
+          <p class="case__index">03 — AMARO</p>
+          <h3 class="h3">Estrategia de Marca &amp; Contenido</h3>
+          <p><span class="label">El desafío</span>Construir una presencia digital cálida, coherente y reconocible para una marca de velas artesanales, comunicando tanto sus productos como la historia y los valores detrás de AMARO.</p>
+          <p class="label">Pilares de contenido</p>
+          <dl class="pillars">
+            <div><dt>Historia de marca</dt><dd>Origen, valores y significado de AMARO.</dd></div>
+            <div><dt>Producto</dt><dd>Velas, aromas y características.</dd></div>
+            <div><dt>Lifestyle</dt><dd>Rituales, hogar y pequeños momentos cotidianos.</dd></div>
+            <div><dt>Educar</dt><dd>Cuidado y uso de las velas.</dd></div>
+          </dl>
+          <p class="tags">Brand Storytelling • Estrategia • Contenido • Dirección Creativa</p>
+        </div>
+        <div class="case__gallery case__gallery--amaro">
+          <img class="shot" src="/assets/amaro-1.jpg" alt="Carrusel: La historia de AMARO" loading="lazy" width="350" height="543">
+          <img class="shot" src="/assets/amaro-2.jpg" alt="Reel de producto de velas AMARO" loading="lazy" width="360" height="542">
+          <img class="shot" src="/assets/amaro-3.jpg" alt="Carrusel educativo: cómo cuidar tus velas" loading="lazy" width="350" height="538">
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ TESTIMONIOS ============ -->
+    <section class="testimonials" id="testimonios">
+      <div class="section-head reveal" data-reveal>
+        <p class="eyebrow">Testimonios</p>
+        <h2 class="h2">Mensajes de <em>clientes</em></h2>
+        <p class="hand">(capturados directo del chat, tal cual llegaron ♡)</p>
+      </div>
+      <div class="bubbles">
+        <blockquote class="bubble bubble--big reveal" data-reveal>
+          <p>Hola Vale! Estos meses que empezamos a trabajar noté cambios asombrosos!<br>
+          Lograste captar el servicio que quería brindar y transmitir 😊<br>
+          Recibo muchos mensajes que agradecen la info y realizan consultas<br>
+          En relación a tus servicios no agregaría nada para mejorar porque mes a mes me sorprendés con tus propuestas<br>
+          Sos resolutiva e innovadora<br>
+          Sin dudas te recomendaría no sólo a mis amigos sino a todos aquellos que tengan muchas ideas para su proyecto profesional, como yo, y no sepan por donde empezar.<br>
+          Super conforme y contenta con tu servicio<br>
+          100% recomendable 😊</p>
+        </blockquote>
+        <blockquote class="bubble bubble--dark reveal" data-reveal>
+          <p>Gracias Vale porque este es un ida y vuelta donde, por un lado hacemos buen equipo y por el otro siempre se aprende algo ☺️🙌🏽💫</p>
+        </blockquote>
+        <blockquote class="bubble reveal" data-reveal>
+          <p>Hola Vale! Muchas Gracias por toda la dedicación que le pones a mi proyecto😊<br>
+          Super feliz con la página, las publicaciones, todo💪🏻👏🏻👏🏻</p>
+        </blockquote>
+        <blockquote class="bubble bubble--dark reveal" data-reveal>
+          <p>Vale estoy por el segundo o tercer posteo y estoy amando lo que hiciste</p>
+          <p>Gracias infinitas!</p>
+          <p>Me encanta</p>
+          <p>🥰</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTO ============ -->
+    <section class="contact" id="contacto">
+      <div class="contact__intro reveal" data-reveal>
+        <p class="eyebrow eyebrow--light">Contacto</p>
+        <h2 class="h2">Tu marca tiene una historia para contar.<br><em>Hagamos que llegue a las personas correctas.</em></h2>
+        <p>Contame sobre tu proyecto y te respondo con los próximos pasos.</p>
+        <ul class="contact__links">
+          <li><span>Email</span><a href="mailto:valeriadeluca421@gmail.com">valeriadeluca421@gmail.com</a></li>
+        </ul>
+        <p class="hand social__title">Seguime en</p>
+        <ul class="social">
+          <li><a class="social__link" href="https://instagram.com/valeriadeluca.cm" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icono-instagram"/></svg>Instagram</a></li>
+          <li><a class="social__link" href="https://www.tiktok.com/@valeriadeluca.cm" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icono-tiktok"/></svg>TikTok</a></li>
+          <li><a class="social__link" href="https://www.tiktok.com/@valeriadeluca.social" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icono-tiktok"/></svg>TikTok en inglés</a></li>
+          <li><a class="social__link" href="https://linkedin.com/in/valeriacdeluca" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icono-linkedin"/></svg>LinkedIn</a></li>
+        </ul>
+        <svg class="mono mono--contact" aria-hidden="true"><use href="#monograma"/></svg>
+      </div>
+
+      <form class="form reveal" data-reveal id="form-contacto" action="https://formspree.io/f/meagpnzd" method="POST" novalidate data-contact-form>
+        <span class="tape tape--form"></span>
+        <p class="hand form__hello">¡Hola Vale! Te escribo porque…</p>
+        <div class="field">
+          <label for="nombre">Nombre *</label>
+          <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email *</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="marca">Marca / negocio</label>
+            <input id="marca" name="marca" type="text">
+          </div>
+          <div class="field">
+            <label for="instagram">Instagram de la marca</label>
+            <input id="instagram" name="instagram" type="text" placeholder="@tumarca">
+          </div>
+        </div>
+        <fieldset class="field">
+          <legend>¿Qué necesitás? *</legend>
+          <div class="pills">
+            <label><input type="checkbox" name="servicio" value="Estrategia de Social Media"><span>Estrategia de Social Media</span></label>
+            <label><input type="checkbox" name="servicio" value="Estrategia de Contenido"><span>Estrategia de Contenido</span></label>
+            <label><input type="checkbox" name="servicio" value="Creación de Contenido / Reels"><span>Creación de Contenido / Reels</span></label>
+            <label><input type="checkbox" name="servicio" value="Análisis y Optimización"><span>Análisis &amp; Optimización</span></label>
+            <label><input type="checkbox" name="servicio" value="No sé todavía"><span>No sé todavía 🙈</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="mensaje">Contame sobre tu proyecto *</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿A qué se dedica tu marca? ¿Qué te gustaría lograr en redes?" required></textarea>
+        </div>
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn--full" data-form-submit>Enviar mensaje ✦</button>
+        <p class="form__privacy">Al enviar, tus datos me llegan a través de Formspree.</p>
+        <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__big">and that's a <em>wrap.</em></p>
+    <ul class="social">
+      <li><a class="social__link" href="https://instagram.com/valeriadeluca.cm" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icono-instagram"/></svg>Instagram</a></li>
+      <li><a class="social__link" href="https://www.tiktok.com/@valeriadeluca.cm" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icono-tiktok"/></svg>TikTok</a></li>
+      <li><a class="social__link" href="https://www.tiktok.com/@valeriadeluca.social" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icono-tiktok"/></svg>TikTok en inglés</a></li>
+      <li><a class="social__link" href="https://linkedin.com/in/valeriacdeluca" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#icono-linkedin"/></svg>LinkedIn</a></li>
+    </ul>
+    <div class="footer__row">
+      <span>© <span data-current-year></span> Valeria Deluca · Community Manager Studio</span>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

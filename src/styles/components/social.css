@@ -1,0 +1,14 @@
+/* Botones de redes sociales (Contacto y pie de página) */
+.social { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .7rem; }
+.social__title { margin: 2rem 0 .7rem; font-size: 1.7rem; }
+.contact .social__title { color: var(--rosa); }
+.social__link {
+  display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; padding: .6rem 1.15rem;
+  border: 1.5px solid currentColor; border-radius: 999px;
+  color: var(--crema); text-decoration: none; font-size: .88rem; font-weight: 400;
+  transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease;
+}
+.social__link svg { width: 18px; height: 18px; flex-shrink: 0; }
+.social__link:hover, .social__link:focus-visible { background: var(--crema); border-color: var(--crema); color: var(--negro); transform: translateY(-2px); }
+.social__link:focus-visible { outline: 2px solid var(--rosa); outline-offset: 3px; }
+.footer .social { margin-bottom: 2.5rem; }

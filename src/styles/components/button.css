@@ -1,0 +1,12 @@
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  padding: .95rem 1.8rem; border-radius: 999px; border: 1.5px solid var(--negro);
+  background: var(--negro); color: var(--crema); text-decoration: none;
+  font-family: var(--sans); font-size: .9rem; font-weight: 500; letter-spacing: .02em;
+  cursor: pointer; transition: transform .25s ease, background .25s ease, color .25s ease, box-shadow .25s ease;
+}
+.btn:hover { background: var(--terracota); border-color: var(--terracota); transform: translateY(-2px); box-shadow: 0 10px 24px -12px rgba(160,92,123,.6); }
+.btn--ghost { background: transparent; color: var(--negro); }
+.btn--ghost:hover { color: var(--crema); }
+.btn--small { padding: .6rem 1.2rem; font-size: .8rem; }
+.btn--full { width: 100%; padding: 1.1rem; font-size: 1rem; }

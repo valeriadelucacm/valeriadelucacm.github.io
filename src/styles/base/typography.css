@@ -1,0 +1,17 @@
+/* Tipografía y encabezados de sección */
+.hand { font-family: var(--hand); font-weight: 500; font-size: 1.5rem; line-height: 1.15; color: var(--malva); margin: 0; }
+.eyebrow {
+  font-size: .75rem; letter-spacing: .28em; text-transform: uppercase; font-weight: 500;
+  color: var(--terracota); margin: 0 0 .9rem;
+  display: inline-flex; align-items: center; gap: .75rem;
+}
+.eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; }
+.eyebrow--light { color: var(--rosa); }
+.h2 {
+  font-family: var(--serif); font-weight: 400; line-height: 1.08; margin: 0 0 1.5rem;
+  font-size: clamp(2.2rem, 5vw, 3.8rem); letter-spacing: -.01em;
+}
+.h2 em, .h3 em { color: var(--terracota); }
+.h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.15; margin: 0 0 1.25rem; }
+.section-head { max-width: 760px; margin: 0 auto clamp(2.5rem, 5vw, 4rem); text-align: center; }
+.section-head .eyebrow::after { content: ""; width: 28px; height: 1px; background: currentColor; }

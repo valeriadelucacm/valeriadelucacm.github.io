@@ -1,0 +1,9 @@
+/* Animaciones de aparición. Solo se ocultan los elementos si el JS cargó (clase .js en <html>),
+   así el contenido sigue visible aunque el script falle. */
+.js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s ease, transform .9s cubic-bezier(.2,.7,.2,1); }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
